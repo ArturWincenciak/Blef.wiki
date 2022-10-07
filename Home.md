@@ -2,13 +2,25 @@ Welcome to the Blef wiki!
 
 ## Dictionary
 
-♥  kier (fr. cœur – serce, nazwa potoczna: czerwień; ang. Hearts)
+♥  kier 
+* pl.: czerwo
+* ang.: hearts
+* fr.: cœur
 
-♦  karo (fr. carreau – czworokątny, nazwa potoczna: dzwonek; ang. Diamonds)
+♦  karo
+* pl.: dzwonek
+* ang.: diamonds
+* fr.: carreau
 
-♣  trefl (fr. trefle – koniczyna, nazwa potoczna: żołądź; ang. Clubs)
+♣  trefl
+* pl.: krajc
+* ang.: clubs
+* fr.: trefle
 
-♠  pik (fr. pique – grot, nazwa potoczna: wino; ang. Spades)
+♠  pik
+* pl.: wino
+* ang.: spades
+* fr.: pique
 
 ---
 
