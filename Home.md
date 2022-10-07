@@ -3,37 +3,51 @@ Welcome to the Blef wiki!
 ## Dictionary
 
 ♥  kier 
-* pl.: czerwo
-* ang.: hearts
-* fr.: cœur
+* pl.: Czerwo
+* ang.: Hearts
+* fr.: Cœur
 
 ♦  karo
-* pl.: dzwonek
-* ang.: diamonds
-* fr.: carreau
+* pl.: Dzwonek
+* ang.: Diamonds
+* fr.: Carreau
 
 ♣  trefl
-* pl.: krajc
-* ang.: clubs
-* fr.: trefle
+* pl.: Krajc
+* ang.: Clubs
+* fr.: Trefle
 
 ♠  pik
-* pl.: wino
-* ang.: spades
-* fr.: pique
+* pl.: Wino
+* ang.: Spades
+* fr.: Pique
 
 ---
-
-as (ang. Ace, fr. un) oraz trzy figury:
-
-Walet (ang. Jack, fr. Valet)
-
-Dama (ang. Queen, fr. Dame)
-
-Król (ang. King, fr. Roi)
+pl.: As
+ang.: Ace
+fr. Un
 
 ---
+pl.: Jupek
+ang.: Jack
+fr. Valet
 
+---
+pl.: Dama
+ang.: Queen
+fr. Dame
+
+---
+pl.: Dama
+ang.: Queen
+fr. Dame
+
+---
+pl.: Król
+ang.: King
+fr. Roi
+
+---
 a pack of cards / a deck of cards = talia kart
 
 suits = kolory
