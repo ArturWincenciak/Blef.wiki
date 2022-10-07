@@ -2,21 +2,25 @@ Welcome to the Blef wiki!
 
 ## Dictionary
 
+---
 ♥  kier 
 * pl.: Czerwo
 * ang.: Hearts
 * fr.: Cœur
 
+---
 ♦  karo
 * pl.: Dzwonek
 * ang.: Diamonds
 * fr.: Carreau
 
+---
 ♣  trefl
 * pl.: Krajc
 * ang.: Clubs
 * fr.: Trefle
 
+---
 ♠  pik
 * pl.: Wino
 * ang.: Spades
