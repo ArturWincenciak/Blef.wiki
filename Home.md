@@ -52,24 +52,45 @@ Welcome to the Blef wiki!
 * fr. Roi
 
 ---
-a pack of cards / a deck of cards = talia kart
+* pl.: talia kart
+* ang.: a pack of cards / a deck of cards
 
-suits = kolory
+---
+* pl.: kolory
+* ang.: suits
 
-face cards = picture cards = figury
+---
+* pl.: figury
+* ang.: face cards / picture cards
 
-dealer = rozdający
+---
+* pl.: rozdający
+* ang.: dealer 
 
-discard = zrzutka / niechciana karta położona na stole
+---
+* pl.: zrzutka / niechciana karta położona na stole
+* ang.: discard
 
-to shuffle = tasować
+---
+* pl.: tasować
+* ang.: shuffle
 
-to deal the cards = rozdawać
+---
+* pl.: rozdawać
+* ang.: to deal the cards
 
-to cut the cards = przekładać
+---
+* pl.: przekładać
+* ang.: to cut the cards
 
-to drop the cards = rozsypać
+---
+* pl.: rozsypać
+* ang.: to drop the cards
 
-to place (sb’s) bets = wykładać
+---
+* pl.: wykładać
+* ang.: to place (sb’s) bets
 
-to take turns = zmienia
+---
+* pl.: zmienia
+* ang.: to take turns
