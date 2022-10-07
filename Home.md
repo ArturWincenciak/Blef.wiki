@@ -23,29 +23,29 @@ Welcome to the Blef wiki!
 * fr.: Pique
 
 ---
-pl.: As
-ang.: Ace
-fr. Un
+* pl.: As
+* ang.: Ace
+* fr. Un
 
 ---
-pl.: Jupek
-ang.: Jack
-fr. Valet
+* pl.: Jupek
+* ang.: Jack
+* fr. Valet
 
 ---
-pl.: Dama
-ang.: Queen
-fr. Dame
+* pl.: Dama
+* ang.: Queen
+* fr. Dame
 
 ---
-pl.: Dama
-ang.: Queen
-fr. Dame
+* pl.: Dama
+* ang.: Queen
+* fr. Dame
 
 ---
-pl.: Król
-ang.: King
-fr. Roi
+* pl.: Król
+* ang.: King
+* fr. Roi
 
 ---
 a pack of cards / a deck of cards = talia kart
