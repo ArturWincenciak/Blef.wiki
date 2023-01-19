@@ -1,4 +1,4 @@
-Welcome to the Blef wiki!
+# Welcome to the Blef wiki!
 
 Order of suits taken from https://pl.wikipedia.org/wiki/Blef_(gra) (Starszeństwo wartości i kolorów)
 
